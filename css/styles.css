@@ -1,0 +1,28 @@
+
+.card-estudiante {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    text-align: center; 
+}
+
+
+.estu-img {
+    width: 120px;     
+    height: 120px;      
+    object-fit: cover;  
+    border-radius: 50%; 
+    margin: 0 auto 12px;
+    display: block;     
+}
+
+
+.card-estudiante input {
+    border-radius: 8px;
+}
+
+.card-totales {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
